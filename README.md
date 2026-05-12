@@ -1,27 +1,34 @@
+# Barcode Studio (Tkinter)
+
 แนวทางในการนำ AI-assisted development มาช่วยพัฒนาเครื่องมือทดสอบ (Test Tool) เพื่อเพิ่มความรวดเร็วในกระบวนการ QA และช่วยลด Manual workload ของทีม
 
-Barcode Studio (Tkinter)
+
 ไฟล์ในโฟลเดอร์นี้เป็นโปรแกรมสร้างบาร์โค้ด Code128 แบบออฟไลน์ (ไม่ส่งข้อมูลออกเน็ต)
 
-ใช้งานแบบรันด้วย Python (แนะนำ)
-ติดตั้ง Python 3.10+ (เลือกติ๊ก Add Python to PATH)
-เปิด Command Prompt (cmd) แล้วเข้าโฟลเดอร์นี้
-สร้าง venv และติดตั้งไลบรารี:
-python -m venv .venv
-.venv\Scripts\activate
-pip install --upgrade pip
-pip install -r requirements.txt
-รันโปรแกรม:
-python barcode_studio.py
-ทำเป็นไฟล์ .exe บน Windows (ปลอดภัยสุดคือ “สร้างเองจากโค้ด”)
-วิธีนี้ช่วยให้คุณไม่ต้องดาวน์โหลดไฟล์ .exe จากคนอื่น (ลดความเสี่ยงมัลแวร์)
+## วิธีใช้งานแบบรันด้วย Python (แนะนำ)
+---
+1. **ติดตั้ง Python 3.10+** (เลือกติ๊ก `Add Python to PATH`)
+2. **เปิด Command Prompt (cmd)** แล้วเข้าโฟลเดอร์นี้
+3. **สร้าง venv และติดตั้งไลบรารี:**
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install --upgrade pip
+   pip install -r requirements.txt
+   python barcode_studio.py
 
-เปิด cmd ในโฟลเดอร์นี้ แล้วรัน:
-build_windows.bat
-ไฟล์ที่ได้จะอยู่ที่:
-dist\BarcodeStudio.exe
-หมายเหตุ: ไฟล์ .exe ที่สร้างด้วย PyInstaller บางครั้งอาจโดน Windows Defender เตือนผิดพลาด (False Positive) ได้
-แนะนำให้สร้างจากเครื่องตัวเอง และอย่ารัน .exe ที่มาจากแหล่งไม่น่าเชื่อถือ
+   ## การทำเป็นไฟล์ .exe บน Windows
+---
+วิธีนี้ช่วยให้คุณไม่ต้องดาวน์โหลไฟล์ .exe จากคนอื่น (ลดความเสี่ยงมัลแวร์) โดยการ **"สร้างเองจากโค้ด"**
 
-เงื่อนไขการกรอก
-รองรับเฉพาะ A-Z, a-z, 0-9 และ - เท่านั้น (เช่น ABC-12345)
+1. เปิด cmd ในโฟลเดอร์นี้
+2. รันคำสั่ง: 
+   ```bash
+   build_windows.bat
+
+   ### **สิ่งที่ปรับปรุงให้ดีขึ้น:**
+*   **ใช้ Headings (`#`, `##`):** แยกหัวข้อใหญ่และหัวข้อย่อยให้ชัดเจน
+*   **ใช้ Code Blocks (
+```):** แยกคำสั่งใน Terminal ออกมา เพื่อให้ดูเป็นระเบียบและกด Copy ได้ง่าย
+*   **ใช้ Bold (`**`):** เน้นคำสำคัญที่ต้องระวัง
+*   **ใช้ Blockquote (`>`):** สำหรับส่วนที่เป็นคำเตือนหรือหมายเหตุ เพื่อให้ดูเด่นขึ้นมาครับ
